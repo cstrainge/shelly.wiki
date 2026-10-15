@@ -63,5 +63,5 @@
 - [Prompts and widgets](Prompts-and-Widgets)
 - [The REPL and persistent history](REPL-and-History)
 - [VS Code and language-server support](Editor-Integration)
+- [Vim integration](Vim-Integration)
 - [Syntax reference](Syntax-Reference)
-

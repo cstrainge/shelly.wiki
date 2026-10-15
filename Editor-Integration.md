@@ -4,6 +4,9 @@ The VS Code extension is **Shelly Shell**, identifier `cstrainge.shelly-shell`.
 It associates `.shy` files with Shelly and launches the installed executable's
 `--language-server` mode over standard input/output.
 
+Classic Vim can use the same server through the repository's
+[Vim adapter](Vim-Integration).
+
 ## Select a server
 
 Install the extension from the Marketplace or use VS Code's **Extensions: Install
@@ -43,4 +46,4 @@ channel when diagnosing process startup or a mismatched executable version.
 
 ---
 
-Related: [REPL highlighting](REPL-and-History) · [Running Shelly](Running-Shelly) · [Language map](Language-Map)
+Related: [Vim integration](Vim-Integration) · [REPL highlighting](REPL-and-History) · [Running Shelly](Running-Shelly) · [Language map](Language-Map)

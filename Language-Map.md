@@ -58,7 +58,7 @@ modules. A script can use all three without changing languages.
 - [Startup and library selection](Startup-and-Standard-Library).
 - [REPL and history](REPL-and-History), [Prompts and widgets](Prompts-and-Widgets).
 - [Terminal formatting](Terminal-Formatting), [Line editing](Line-Editing),
-  [Editor integration](Editor-Integration).
+  [VS Code integration](Editor-Integration), [Vim integration](Vim-Integration).
 
 [Recipes](Recipes) combines topics into small programs. The
 [syntax reference](Syntax-Reference) is a compact reminder once the concepts are
