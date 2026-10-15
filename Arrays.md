@@ -78,6 +78,9 @@ use `any`.
 - Prelude: `empty`, `sum`, `min`, `max`, `unique`, `append`, `prepend`, `push`,
   `push_many`, `pop`, `peek`.
 
+Numeric `sort` uses the [exact mixed-number comparison](Numbers-and-Logic#equality-and-ordering)
+used by `<`, `<=`, `>`, and `>=`.
+
 `reverse`, `sort`, `append`, and `prepend` return new arrays. Stack methods mutate
 `$self`; `push` adds at the front, `push_many` pushes in supplied order, and `pop`
 removes the front item. `min`, `max`, `pop`, and `peek` can return `()` when empty.

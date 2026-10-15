@@ -41,6 +41,23 @@ text, including executable String references' text.
 
 `<`, `<=`, `>`, and `>=` order numbers. Ordering Strings or structs is an error.
 Same-type named numeric values support ordering through their underlying numbers.
+Mixed Integer/Float comparisons preserve the Integer's exact value; they do not
+round it to Float first. Equality, relational operators, and numeric array sorting
+use the same relation. Arithmetic promotion remains a separate rule.
+
+<!-- example: NUMBERS-EXACT-ORDER -->
+```shy
+let $serial = 9007199254740993
+let $rounded: Float = 9007199254740992.0
+echo ($serial == $rounded) ($serial > $rounded)
+let $ordered = [$serial, $rounded].sort
+echo $ordered[0].type $ordered[1].type
+```
+
+```text
+false true
+Float Integer
+```
 
 ## Truthiness
 

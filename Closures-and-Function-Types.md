@@ -1,7 +1,9 @@
 # Closures and function types
 
 An anonymous `fn` expression is a function value. Creating it does not run its
-body. It captures live bindings from its creation environment.
+body. It captures live bindings from its creation environment. Omit the return
+annotation only when the closure returns `()`. Use `: any` for a dynamic result
+or an explicit type for a fixed result, just as for [named functions](Functions-and-Calls).
 
 <!-- example: CLOSURES-COUNTER -->
 ```shy

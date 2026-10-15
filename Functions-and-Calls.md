@@ -20,10 +20,34 @@ required. Other conversions are explicit. A final expression supplies the result
 `return value` supplies it early. A trailing newline or semicolon does not discard
 that result. Bare `return` and an empty body produce `()`.
 
-Current function definitions with omitted annotations accept unrestricted values
-and results. Use `: ()` when a function must return unit, and explicit result types
-for reusable interfaces. A function *prototype* has a different omission rule:
-its omitted result is `()`. See [function types](Closures-and-Function-Types).
+Omitting the return annotation means `: ()`: the function must produce unit.
+Use `: any` for a function whose result may have any type, or declare the required
+result type. This rule also applies to methods, anonymous functions, and
+[function prototypes](Closures-and-Function-Types). Unannotated parameters still
+accept any value.
+
+<!-- example: FUNCTIONS-RETURN-CONTRACTS -->
+```shy
+fn announce($text: String)
+{
+    echo $text
+    ()
+}
+fn identity($value): any { $value }
+fn answer(): Integer { 42 }
+echo (announce "Ready") (identity "memo") (answer)
+```
+
+```text
+Ready
+() memo 42
+```
+
+A final command can return `ExecResult`. The explicit `()` above ends the function
+with unit after printing. The output text is separate from the function’s value.
+A known incompatible result is rejected before execution. Results whose type is
+only known at runtime are checked when the function returns. `return value`
+obeys the same contract as a trailing expression.
 
 ## A word depends on its position
 

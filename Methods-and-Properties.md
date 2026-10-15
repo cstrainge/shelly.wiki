@@ -29,6 +29,10 @@ Use `.method`, not `.method()`, for a no-argument method. The latter supplies a
 unit argument. `any::method` can provide behavior across types, with more specific
 methods selected through normal method resolution.
 
+Methods follow the [function return rules](Functions-and-Calls): no result
+annotation means `()`. Mutating `$self` does not require returning it; declare
+`: any` or a concrete result type when a method also returns a value.
+
 ## Computed properties
 
 `get_name` supplies readable `.name`; `set_name` supplies writable `.name`.

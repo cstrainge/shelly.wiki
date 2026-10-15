@@ -24,6 +24,9 @@ Placeholders below describe forms rather than executable programs.
 | `import path::{ Name } [when expression]` | [Modules](Modules) |
 | `[when expression] declaration` | [Conditional code](Conditional-Code) |
 
+An omitted function result is `()`, including methods and anonymous functions.
+Write `: any` explicitly for a dynamic result. See [function contracts](Functions-and-Calls).
+
 ## Type forms
 
 | Type | Meaning |
