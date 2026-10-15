@@ -38,6 +38,8 @@ modules. A script can use all three without changing languages.
 ## Shell execution and composition
 
 - [Pipelines](Pipelines) and [Pipeline formats](Pipeline-Formats).
+- [Pipeline splits](Pipeline-Splits): nested branches, required alignment guides,
+  streaming fan-out, and portable tab settings.
 - [Commands and exit status](Commands-and-Exit-Status).
 - [Redirection](Redirection) and [Environment](Environment).
 - [Errors and cleanup](Errors-and-Cleanup).

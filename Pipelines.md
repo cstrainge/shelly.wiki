@@ -44,6 +44,9 @@ one array item; a later stage can spread it into function arguments with `$...`.
 A stage returning `()` passes that value onward. It does not forward an earlier
 item or silently filter the item out.
 
+To send an upstream stream down several paths, use [visual pipeline splits](Pipeline-Splits).
+Each branch is connected to a specific pipe by aligned guides.
+
 ## Collect at the end
 
 A final bare variable is an assignment destination. Declare it first. An array

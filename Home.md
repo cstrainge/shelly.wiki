@@ -27,6 +27,10 @@ stage expression, and the final variable collects the answers. The source and
 answers are typed values throughout. [Pipelines](Pipelines) explains how this
 extends to processes, conversions, and streams.
 
+[Pipeline splits](Pipeline-Splits) let the same upstream stream feed several
+paths. Aligned connectors show which stage supplies each branch, so you can
+transform or collect each path independently without running the source again.
+
 ## Choose a route
 
 | I want to… | Start here |
@@ -35,6 +39,7 @@ extends to processes, conversions, and streams.
 | Run scripts or use it as my shell | [Running Shelly](Running-Shelly) |
 | Understand the language as a whole | [Language map](Language-Map) |
 | Process structured data | [Arrays](Arrays), [Hash maps](Hash-Maps), [Pipelines](Pipelines) |
+| Send one stream down several paths | [Pipeline splits](Pipeline-Splits) |
 | Build reusable application code | [Functions](Functions-and-Calls), [Structs](Structs), [Modules](Modules) |
 | Work with files and services | [Bytes and I/O](Bytes-and-IO), [JSON](JSON), [HTTP](HTTP) |
 | Customize my terminal | [REPL](REPL-and-History), [Prompts and widgets](Prompts-and-Widgets) |

@@ -58,6 +58,7 @@ one type object. Hash typed-empty syntax is `[String: Integer]`.
 | `match value { pattern => { result } }` | [Matching](Match-and-Type-Guards) |
 | `source \| stage` | [Pipelines](Pipelines) |
 | `source format:\|:Type stage` | [Pipeline conversion](Pipeline-Formats) |
+| Aligned `\-` and vertical `\|` guides | [Pipeline splits](Pipeline-Splits) |
 | `command -> target` | [Redirection](Redirection) |
 | `::command` | External command lookup |
 
@@ -70,6 +71,10 @@ control whether a union belongs to its return type or to the function value.
 Statements can be separated by newlines or `;`. A backslash continues a line.
 `#` begins a comment. Double-quoted Strings interpolate; single-quoted Strings
 remain literal. `$array...` spreads arguments/items; bare `$` means pipeline input.
+
+`#tab-size N` in the file header selects tab stops for that source. Precedence is
+file directive, explicit `--tab-width N`, `$SHELLY_TAB_SIZE`, then 4. See
+[split alignment and tabs](Pipeline-Splits#share-tabbed-scripts).
 
 ---
 

@@ -39,6 +39,12 @@ echo $title # This comment is not part of the String.
 Northern lights
 ```
 
+A header line `#tab-size N` is a tokenizer directive rather than an ordinary
+comment. It chooses tab stops for that source, with `N` from 1 through 32.
+Original tabs and string contents are preserved. This matters when drawing
+[pipeline splits](Pipeline-Splits): `\-` starts a branch, and vertical `|` guides
+must continue its connection across intervening diagram rows.
+
 
 Use spaces around arithmetic operators. This avoids confusing a path such as
 `$root/file` with division such as `$root / $size`.

@@ -32,6 +32,8 @@ Use `shelly --help` for the installed build's complete option list.
 
 Useful options include `--login`/`-l`, `--norc`, `--rcfile PATH`,
 `--no-banner`/`-b`, `--mono`/`-m`, and `--tab-width NUMBER`/`-t`.
+Tab widths accept 1 through 32; a file header `#tab-size N` overrides the CLI
+setting, which overrides `$SHELLY_TAB_SIZE` (default 4). See [pipeline splits](Pipeline-Splits).
 The RC loads only in interactive mode. Login profiles are a separate startup step.
 
 ## Script arguments

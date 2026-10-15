@@ -62,6 +62,12 @@ receive the conventional colon-separated text. Conversion uses target
 | `$SHELLY_MODULE_PATH` | Search directories for ordinary imports. |
 | `$SHELLY_STD_PATH` | Override standard-library search. |
 | `$SHELLY_STD_FOUND` | Selected prelude root, `embedded`, or `()`. |
+| `$SHELLY_TAB_SIZE` | Default source tab stops, from 1 through 32; defaults to 4. |
+
+A source's `#tab-size N` directive takes precedence over an explicit `--tab-width N`
+option, which takes precedence over `$SHELLY_TAB_SIZE`. Set the variable in a
+startup script to affect later submissions and module loads. Export it when child
+Shelly processes should inherit it. See [pipeline splits](Pipeline-Splits).
 
 Prompt, widget, history, and highlighting settings are described in their own
 chapters. Environment variable names are case sensitive.

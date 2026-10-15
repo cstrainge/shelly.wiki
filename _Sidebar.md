@@ -32,6 +32,7 @@
 **Shell and modules**
 
 - [Pipelines](Pipelines)
+- [Pipeline splits](Pipeline-Splits)
 - [Pipeline formats](Pipeline-Formats)
 - [Commands and exit status](Commands-and-Exit-Status)
 - [Redirection](Redirection)

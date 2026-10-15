@@ -17,6 +17,10 @@ A newly installed binary takes effect in a new process, not an already-running R
 - Ctrl+C interrupts a foreground child or discards input; Shelly remains running.
 - Ctrl+D on an empty buffer exits.
 
+For [split pipeline diagrams](Pipeline-Splits), use manual multiline mode or paste
+the complete diagram before submitting it. `$SHELLY_TAB_SIZE` selects the inherited
+tab default; a source header `#tab-size N` and explicit CLI options take precedence.
+
 ## History storage
 
 `$history_path: String | ()` defaults to `~/.shelly_history.jsonl`.

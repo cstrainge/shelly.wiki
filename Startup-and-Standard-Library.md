@@ -21,6 +21,10 @@ A profile may configure `$SHELLY_STD_PATH` before library initialization. It may
 also call `prelude_reload` explicitly when it needs the selected prelude immediately.
 The user RC receives the initialized prelude.
 
+Set `$SHELLY_TAB_SIZE` in a profile or RC to choose the default tab stops for later
+source parsing. Precedence is file `#tab-size N`, explicit `--tab-width N`, then
+`$SHELLY_TAB_SIZE`, then 4. See [pipeline splits](Pipeline-Splits) for alignment rules.
+
 ## Standard-library search
 
 When `$SHELLY_STD_PATH` is unset, filesystem defaults are searched left to right:
